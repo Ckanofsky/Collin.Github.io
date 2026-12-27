@@ -1,10 +1,15 @@
 ---
 layout: default
 ---
-{% include navheader.html header=site.data.sitetext[site.locale].header nav=site.data.navigation.robopack %}
+{%- comment -%}
+  Include parameters may only use plain dotted names (no brackets),
+  so look up the Robopack text once and pass its parts by name.
+{%- endcomment -%}
+{%- assign robopack_text = site.data.sitetext[site.locale] -%}
+{% include navheader.html header=robopack_text.header nav=site.data.navigation.robopack %}
 
 {% include Goals.html %}
 {% include portfolio_grid.html %}
-{% include about.html about=site.data.sitetext[site.locale].about %}
+{% include about.html about=robopack_text.about %}
 {% include DailyJournal.html %}
 {% include contact.html %}
