@@ -1,1 +1,1 @@
-# [Collin Kanofsky Senior Portfolio](https://ckanofskyschool.github.io/Collin.Github.io/)
+# [Collin Kanofsky Senior Portfolio](https://ckanofsky.github.io/Collin.Github.io/)
