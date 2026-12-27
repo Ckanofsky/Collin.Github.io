@@ -94,25 +94,25 @@ projects:
 
     - id: console
       title: "FPGA Game Console"
-      meta: "Personal Project · 2026"
+      meta: "Dorm Project · 2026"
       subtitle: "A homemade 3D game console on an FPGA"
-      summary: "A 3D game console built from scratch on an FPGA, with my own GPU, wireless controllers and programming language."
+      summary: "A 3D game console built from scratch on an FPGA, with our own GPU, wireless controllers and programming language."
       # image: assets/img/projects/console.jpg
       alt: "FPGA game console"
       icon: fas fa-gamepad
       description: >-
-        A 32-bit 3D game console I'm building on a Sipeed Tang Mega 138K FPGA board. The GPU,
-        display output and memory system are my own Verilog, running alongside the chip's
-        built-in RISC-V CPU, and the console draws to a TV over HDMI at 1280×720 and 60 Hz.
-        Games are written in Rivet, a programming language I created for it, and played on
-        wireless ESP32 controllers with their own screens. It's still a work in progress.
+        A 32-bit 3D game console we're building in our dorm on a Sipeed Tang Mega 138K FPGA
+        board. The GPU, display output and memory system are our own Verilog, running alongside
+        the chip's built-in RISC-V CPU, and the console draws to a TV over HDMI at 1280×720 and
+        60 Hz. Games are written in Rivet, a programming language we created for it, and played
+        on wireless ESP32 controllers with their own screens. It's still a work in progress.
       highlights:
-        - "Designed a tile-based 3D GPU in Verilog with depth buffering, lighting, mipmapped textures, fog, transparency and 2× anti-aliasing"
-        - "Measured 92,160 triangles per frame at 60 fps on the board"
-        - "Wrote HDMI output from scratch, including the TMDS encoder and video timing"
-        - "Created Rivet, a programming language for the console, with a C++ compiler that outputs RISC-V assembly"
-        - "Built wireless ESP32 controllers with a custom radio protocol"
-        - "Built a pipeline that turns Blender models into the GPU's triangle format"
+        - "We designed a tile-based 3D GPU in Verilog with depth buffering, lighting, mipmapped textures, fog, transparency and 2× anti-aliasing"
+        - "We measured 92,160 triangles per frame at 60 fps on the board"
+        - "We wrote the HDMI output from scratch, including the TMDS encoder and video timing"
+        - "We created Rivet, our own programming language for the console, with a C++ compiler that outputs RISC-V assembly"
+        - "We built wireless ESP32 controllers with a custom radio protocol"
+        - "We built a pipeline that turns Blender models into the GPU's triangle format"
       skills: ["Verilog", "FPGA", "RISC-V", "C++", "ESP32", "Computer graphics"]
       link: "https://github.com/SynoCantCode/fpga-game-console"
       link_text: "View on GitHub"
@@ -131,9 +131,9 @@ about:
     taught me CAD, fabrication, programming and how to keep a big team project on track.
 
 
-    Since then I've taken on bigger projects of my own: a frisbee launcher for Fab Academy in
-    2024, the Robopack for my senior engineering capstone at Charlotte Latin School, and now a
-    3D game console built from scratch on an FPGA. I like working across the whole project, from
+    Since then I've taken on bigger projects: a frisbee launcher for Fab Academy in 2024, the
+    Robopack for my senior engineering capstone at Charlotte Latin School, and now a 3D game
+    console that we're building from scratch on an FPGA in our dorm. I like working across the whole project, from
     mechanical design and fabrication to circuit boards, firmware and software.
 
 # ---------------------------------------------------------------------------
