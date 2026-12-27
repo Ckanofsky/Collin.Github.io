@@ -1,0 +1,47 @@
+// Styling for the home page skills and contact sections
+
+#skills {
+  .skill-group {
+    margin-bottom: 30px;
+  }
+  .skill-card {
+    height: 100%;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 8px;
+    background-color: $white;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    h4 {
+      margin: 15px 0;
+      text-transform: none;
+    }
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      li {
+        padding: 6px 0;
+        color: $gray-700;
+        border-bottom: 1px solid $gray-200;
+        &:last-child {
+          border-bottom: none;
+        }
+      }
+    }
+  }
+}
+
+section#contact {
+  .section-subheading {
+    color: $gray-400 !important;
+  }
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    .btn i {
+      margin-right: 8px;
+    }
+  }
+}

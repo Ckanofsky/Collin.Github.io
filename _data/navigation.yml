@@ -1,31 +1,30 @@
+# Menu links for each page.
 #
-# Work based on https://github.com/mmistakes/minimal-mistakes/blob/master/_data/ui-text.yml
-#
-# Configuration: Add to _config.yml
-# locale: "en-US"  [YOUR PREFERRED LOCALE]
-#
-# How to use:
-# {{ site.data.navigation[site.locale].nav.<var_name> | default: 'text' }}
+#   section: scrolls to the section with that id on the same page
+#   url:     goes to another page (relative to the site root)
 
-# English (default)
-# -----------------
-en: &DEFAULT_EN
-  nav:
-    - title: "Project Goal"
-      section: Goals
-    - title: "Portfolio"
-      section: portfolio
-    - title: "About"
-      section: about
-    - title: "Daily Journal"
-      section: DailyJournal
-    - title: "Final Reflection"
-      section: reflection
-en-US:
-  <<: *DEFAULT_EN
-en-CA:
-  <<: *DEFAULT_EN
-en-GB:
-  <<: *DEFAULT_EN
-en-AU:
-  <<: *DEFAULT_EN
+# Home page (index.md)
+home:
+  - title: "Projects"
+    section: projects
+  - title: "About"
+    section: about
+  - title: "Skills"
+    section: skills
+  - title: "Contact"
+    section: contact
+
+# Robopack page (robopack.html)
+robopack:
+  - title: "All Projects"
+    url: "./"
+  - title: "Overview"
+    section: Goals
+  - title: "Build"
+    section: portfolio
+  - title: "Story"
+    section: about
+  - title: "Daily Journal"
+    section: DailyJournal
+  - title: "Reflection"
+    section: reflection

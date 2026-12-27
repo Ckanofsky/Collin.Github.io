@@ -1,0 +1,36 @@
+{%- comment -%}
+  Home page skills. Content comes from _data/home.yml (skills).
+{%- endcomment -%}
+{%- assign skills = site.data.home.skills -%}
+<!-- Skills -->
+<section class="bg-light page-section" id="{{ skills.section | default: "skills" }}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-heading text-uppercase">{{ skills.title | default: "Skills" }}</h2>
+        {%- if skills.text %}
+        <h3 class="section-subheading text-muted">{{ skills.text }}</h3>
+        {%- endif %}
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      {%- for group in skills.groups %}
+      <div class="col-md-6 col-lg-4 skill-group">
+        <div class="skill-card">
+          <span class="fa-stack fa-2x">
+            <i class="fas fa-circle fa-stack-2x text-primary"></i>
+            <i class="{{ group.icon | default: "fas fa-star" }} fa-stack-1x fa-inverse"></i>
+          </span>
+          <h4>{{ group.title }}</h4>
+          <ul>
+            {%- for item in group.items %}
+            <li>{{ item }}</li>
+            {%- endfor %}
+          </ul>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<!-- End Skills -->

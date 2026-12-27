@@ -17,9 +17,9 @@ remote_theme: raviriley/agency-jekyll-theme
 url    : "https://ckanofskyschool.github.io" # the base hostname & protocol for your site
 baseurl: "/Collin.Github.io" # the subpath of your site
 
-title      : Collin Kanofsky Senior Engineering
-email      : Collin.kanofsky@gmail.com #this is also the email contact forms will go to
-description: "Senior engineering capstone portfolio showcasing the Robopack — an autonomous backpack-carrying robot built with a Raspberry Pi, AI camera, and custom PID control."
+title      : Collin Kanofsky
+email      : Collin.kanofsky@gmail.com
+description: "Engineering portfolio of Collin Kanofsky: the Robopack, a Fab Academy frisbee launcher, FIRST robotics (FTC & FRC) and an FPGA game console."
 author     : Collin Kanofsky
 logo       : 
     path   : assets/img/logo/CK-Gear-Logo_APPROVED-125x125.png

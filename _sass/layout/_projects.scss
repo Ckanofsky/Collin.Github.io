@@ -1,0 +1,182 @@
+// Styling for the home page project cards and their pop-ups
+
+#projects {
+  .project-item {
+    margin-bottom: 30px;
+  }
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: $white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s, transform 0.3s;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+  }
+}
+
+// Photo area: fixed shape so every card lines up, photo or not
+.project-media {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: $gray-200;
+  cursor: pointer;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .project-hover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    color: $white;
+    font-size: 20px;
+    background: fade-out($primary, 0.1);
+    transition: opacity 0.4s;
+    @include heading-font;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  &:hover .project-hover,
+  &:focus .project-hover {
+    opacity: 1;
+  }
+}
+
+// Shown when a project has no photo yet
+.project-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: $gray-600;
+  background: repeating-linear-gradient(
+    135deg,
+    $gray-200,
+    $gray-200 14px,
+    $gray-100 14px,
+    $gray-100 28px
+  );
+  i {
+    font-size: 64px;
+    margin-bottom: 12px;
+    color: $gray-500;
+  }
+  span {
+    font-size: 14px;
+    font-style: italic;
+    @include serif-font;
+  }
+}
+
+.project-placeholder-lg {
+  aspect-ratio: 16 / 10;
+  max-width: 640px;
+  margin: 0 auto 30px;
+  border-radius: 8px;
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 25px;
+  h4 {
+    margin-bottom: 10px;
+    text-transform: none;
+  }
+}
+
+.project-meta {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: darken($primary, 35%); // dark gold, readable on white
+  @include heading-font;
+}
+
+.project-summary {
+  margin-bottom: 15px;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+  li {
+    padding: 4px 12px;
+    font-size: 13px;
+    border-radius: 999px;
+    color: $gray-800;
+    background-color: $gray-200;
+  }
+}
+
+.project-tags-center {
+  justify-content: center;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto; // keeps buttons at the bottom so cards line up
+}
+
+.project-actions-center {
+  justify-content: center;
+}
+
+// Pop-up details
+.project-modal {
+  .modal-content {
+    img {
+      max-height: 60vh;
+    }
+    .project-description {
+      text-align: left;
+      p {
+        margin-bottom: 20px;
+      }
+    }
+    .project-subhead {
+      margin: 10px 0 15px;
+      text-align: left;
+    }
+    .project-highlights {
+      margin-bottom: 30px;
+      padding-left: 20px;
+      text-align: left;
+      li {
+        margin-bottom: 8px;
+        line-height: 1.6;
+      }
+    }
+    .project-tags {
+      margin-bottom: 30px;
+    }
+  }
+}

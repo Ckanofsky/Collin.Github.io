@@ -1,0 +1,121 @@
+{%- comment -%}
+  Home page project cards + their pop-ups. Content comes from _data/home.yml (projects).
+{%- endcomment -%}
+{%- assign projects = site.data.home.projects -%}
+<!-- Projects -->
+<section class="bg-light page-section" id="{{ projects.section | default: "projects" }}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-heading text-uppercase">{{ projects.title | default: "Projects" }}</h2>
+        {%- if projects.text %}
+        <h3 class="section-subheading text-muted">{{ projects.text }}</h3>
+        {%- endif %}
+      </div>
+    </div>
+    <div class="row">
+      {%- for project in projects.list %}
+      <div class="col-md-6 project-item">
+        <div class="project-card">
+          <a class="project-media" data-toggle="modal" href="#project-{{ project.id }}" aria-label="More about {{ project.title }}">
+            {%- if project.image %}
+            <img src="{{ project.image | relative_url }}" alt="{{ project.alt | default: project.title }}" loading="lazy">
+            {%- else %}
+            <div class="project-placeholder">
+              <i class="{{ project.icon | default: "fas fa-image" }}"></i>
+              <span>Photo coming soon</span>
+            </div>
+            {%- endif %}
+            <div class="project-hover">
+              <span><i class="fas fa-plus"></i> Details</span>
+            </div>
+          </a>
+          <div class="project-body">
+            {%- if project.meta %}
+            <p class="project-meta">{{ project.meta }}</p>
+            {%- endif %}
+            <h4>{{ project.title }}</h4>
+            <p class="project-summary text-muted">{{ project.summary }}</p>
+            {%- if project.skills %}
+            <ul class="project-tags">
+              {%- for skill in project.skills limit: 4 %}
+              <li>{{ skill }}</li>
+              {%- endfor %}
+            </ul>
+            {%- endif %}
+            <div class="project-actions">
+              <a class="btn btn-primary text-uppercase" data-toggle="modal" href="#project-{{ project.id }}">Details</a>
+              {%- if project.link %}
+              <a class="btn btn-outline-dark text-uppercase" href="{{ project.link }}"{% if project.external %} target="_blank" rel="noopener"{% endif %}>{{ project.link_text | default: "View project" }}</a>
+              {%- endif %}
+            </div>
+          </div>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+<!-- End Projects -->
+
+<!-- Project Pop-ups -->
+{%- for project in projects.list %}
+<div class="portfolio-modal project-modal modal fade" id="project-{{ project.id }}" tabindex="-1" role="dialog" aria-hidden="true" aria-labelledby="project-{{ project.id }}-title">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="close-modal" data-dismiss="modal">
+        <div class="lr">
+          <div class="rl"></div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="modal-body">
+              <h2 class="text-uppercase" id="project-{{ project.id }}-title">{{ project.title }}</h2>
+              <p class="item-intro text-muted">{{ project.subtitle }}</p>
+              {%- if project.image %}
+              <img class="img-fluid d-block mx-auto rounded" src="{{ project.image | relative_url }}" alt="{{ project.alt | default: project.title }}" loading="lazy">
+              {%- else %}
+              <div class="project-placeholder project-placeholder-lg">
+                <i class="{{ project.icon | default: "fas fa-image" }}"></i>
+                <span>Photo coming soon</span>
+              </div>
+              {%- endif %}
+              <div class="project-description">{{ project.description | markdownify }}</div>
+              {%- if project.highlights %}
+              <h5 class="project-subhead text-uppercase">Highlights</h5>
+              <ul class="project-highlights">
+                {%- for highlight in project.highlights %}
+                <li>{{ highlight }}</li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+              {%- if project.skills %}
+              <ul class="project-tags project-tags-center">
+                {%- for skill in project.skills %}
+                <li>{{ skill }}</li>
+                {%- endfor %}
+              </ul>
+              {%- endif %}
+              <div class="project-actions project-actions-center">
+                {%- if project.link %}
+                <a class="btn btn-primary text-uppercase" href="{{ project.link }}"{% if project.external %} target="_blank" rel="noopener"{% endif %}>
+                  <i class="fas {% if project.external %}fa-external-link-alt{% else %}fa-arrow-right{% endif %}"></i>
+                  {{ project.link_text | default: "View project" }}
+                </a>
+                {%- endif %}
+                <button class="btn btn-outline-dark text-uppercase" data-dismiss="modal" type="button">
+                  <i class="fas fa-times"></i>
+                  {{ projects.closebutton | default: "Close" }}
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{%- endfor %}
+<!-- End Project Pop-ups -->
