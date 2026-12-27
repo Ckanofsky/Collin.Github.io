@@ -19,8 +19,8 @@ en: &DEFAULT_EN
       section: about
     - title: "Daily Journal"
       section: DailyJournal
-    - title: "Contact"
-      section: contact
+    - title: "Final Reflection"
+      section: reflection
 en-US:
   <<: *DEFAULT_EN
 en-CA:

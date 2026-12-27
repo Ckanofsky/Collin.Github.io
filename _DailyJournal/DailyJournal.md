@@ -1,10 +1,10 @@
 ---
 title: Daily Journal
 subtitle: Everyday documentation of robot creation
-image: assets/img/portfolio/04-full.jpg
+image: assets/img/portfolio/Mechanical/8020FrameStart.png
 alt: 
 ---
-
+ 
 ## 9/16/2025
 Today, we learned about Git, Github, Github desktop, and the browser github as well. Specifically, we focused on how changes are stored in Git and the ability to create branches of the repo for development without affecting the original branch.
 
@@ -72,7 +72,7 @@ This code worked amazing and had very simular functions to the example, but a fe
 
 ### Video of the Code Functioning
 
-<video width="320" height="240" controls>
+<video style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" controls>
   <source src="assets/img/portfolio/DailyJournal/ObjectDetectVideo.mp4" type="video/mp4">
 </video>
 
@@ -82,7 +82,7 @@ Today, I continued working on the electrical testing setup I started on 10/7/202
 
 ### Video of motor moving
 
-<video width="320" height="240" controls>
+<video style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" controls>
   <source src="assets/img/portfolio/DailyJournal/Motor moving.mp4" type="video/mp4">
 </video>
 
@@ -244,13 +244,13 @@ Uh oh... so I might have tried to attach the 2 sides of the board with solder al
 I once again set out to remill my board, and this time, the holes lined up even closer than before. After milling, I used pin headers through the holes, which were a perfect friction fit to keep the pins held in place without holding them, and soldered on the open side where the pin and pad were available. Once soldered, I flipped the borad over and cut off the plastic and extra end parts of the pin header, then soldered those ends onto the board completing the connection. Whle this method had a slight flaw that the circular pads around the hold which weren't alligned with the holes would have the risk of tearing the hole, I got lucky and while some tracers almost disconnected, all of them remained relatively intact. Below is the board and the step I went through to make the soldering work:
 
 
-<img src="assets/img/portfolio/DailyJournal/SeeedBackPinsPlaced.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/SeeedBackPinsPlaced.jpg">
 
-<img src="assets/img/portfolio/DailyJournal/SeeedFrontPinsSoldered.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/SeeedFrontPinsSoldered.jpg">
 
-<img src="assets/img/portfolio/DailyJournal/SeeedFrontSoldered.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/SeeedFrontSoldered.jpg">
 
-<img src="assets/img/portfolio/DailyJournal/SeeedBackSoldered.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/SeeedBackSoldered.jpg">
 
 ## 11/13/2025
 
@@ -290,7 +290,7 @@ I have also been working on the electical crimping on the side when I have nothi
 
 Today, we had a very sad loss...
 
-<img src="assets/img/portfolio/DailyJournal/MechanicalPhotos/Order.png" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/MechanicalPhotos/Order.png">
 
 The reason for which I have dropped 200$ on the harware for my project is because yesterday at robotics, I cut the 80-20 Material for the base of the Robopack, which was the 2 27" pieces and 2 17" pieces. I cut these using a Aluminium Chop Saw, and then used a grinder, debur tool, file, and some helpfull teamates to clean up the edges and make them smooth. Shout out to my robotics mentor Ray Kimble for overseeing the machining proccess and making sure I was cutting safely and correctly!
 
@@ -304,7 +304,7 @@ Due to waiting on the 8020 order & the crimping materials to come in, I will be 
 
 Quick update from yesterday, I finally cut out my topography file as shown below, I was a bit concerned about the CNC breaking due to the depth of which my file went and the vacuum shoe being in the way, but Dr. Taylor helped me lock the vacuum shoe higher up which made the cut a success. 
 
-<img src="assets/img/portfolio/DailyJournal/2x4topo.png" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/DailyJournal/2x4topo.png">
 
 
 Today, as I wait for my crimps and the 80-20 materials to come in, I decided to fix the slight issue in the gearbox CAD which made only one of the 4 holes on the motor align, and then started printing a gearbox for both the left and right side so I am ready to attach when the 80-20 hardware arrives. My hope is that when the 80-20 stuff arrives, I can quickly build the main aspects of the robot and have the spacing and layouts to do my electrical wiring. Things are looking good so far!
@@ -353,20 +353,20 @@ As I was pouring in the material, a critical issue appeared. The material was le
 
 With my issue fixed I proceeded to pour into the mold, with each minute the mold material got less fluid and harder to move, but I was able to fill the mold just in time and put a nice extra coat on top to ensure even if the level of mold went down a bit, the wheel would still have adequate material.
 
-<img src="assets/img/portfolio/Mechanical/WheelMolding/MoldingSetup.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/Mechanical/WheelMolding/MoldingSetup.jpg">
 
-<img src="assets/img/portfolio/Mechanical/WheelMolding/AfterPourChaos.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/Mechanical/WheelMolding/AfterPourChaos.jpg">
 
 
 ## 1/20/2026
 
 I spent today removing the molded wheel from the mold itself, which was a bit of a struggle, but not terrible. Once I got the wheel out, I used a wire snip and knife to clean up the edges and the wheel turned out great. Based on the result, I decided to use this molded wheel technique for all 4 wheels.
 
-<img src="assets/img/portfolio/Mechanical/WheelMolding/MoldCured.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/Mechanical/WheelMolding/MoldCured.jpg">
 
-<img src="assets/img/portfolio/Mechanical/WheelMolding/25Wheel.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/Mechanical/WheelMolding/25Wheel.jpg">
 
-<img src="assets/img/portfolio/Mechanical/WheelMolding/FinishedWheel.jpg" width="320" height="240">
+<img style="display:block; margin:0 auto; width:100%; max-width:1080px; height:auto;" src="assets/img/portfolio/Mechanical/WheelMolding/FinishedWheel.jpg">
 
 However, before I mold the rest of my wheels, I had a few improvements I wanted to make to the molding process. The first modification I plan to do is hotglue along the bottom of the wheel hub to help solve the leaking issues. Second, I 3D printed a top clamp which also has a funnel so that I have a bigger area to pour into and any extra buildup is contained and funneled back into the mold once the level has decreased.
 
@@ -378,9 +378,7 @@ Today, I molded my second wheel using the new top clamp, which also acts as a fu
 
 Today after school, I was able to get the Robopack to follow me!!! I used a rough algorithem on the seeedRP2040 which takes in the output from the vision system on the Raspberry Pi, the output being "A T## D##". The A stands for automatic, T for translational meaning the angle from center, and D for distance though it is actual area, not distance being outputed(ik I need to fix this later). The seeedRP2040 takes in this data and does a simple deadzone response, where if the values are outside of a chosen range of Distance & Angle, then the robot responds by setting the motor powers to a single response value until the values are back within the deadzone range. For example: If the human is detected to be to the left of the deadzone, the robot will set motor powers to -10% left motor and +10% right motor until the human is in the center again.
 
-<video width="320" height="240" controls>
-  <source src="assets/img/portfolio/DailyJournal/" type="video/mp4">
-</video>
+<!-- VIDEO NEEDED: Deadzone follow test (1/27/2026) -->
 
 While this works great for an initial test and proof of concept, this approach has a few critical flaws. For example: If the human gets further away from the robot, the robot will never speed up beyond its static algorithem which simply says "if human far, go to 10% speed forward" and the same thing happens with turning as well. If you try to mitigate this issue by increasing the max speed, the robot then overshoots its target and shakes back and forth.
 
@@ -457,9 +455,7 @@ setPower(output)
 
 For the robopack program I tested today, I chose to only implement a P-Controller to start. The reason for this is due to the margin of error I am allowing which is a lot and the simplicity of a P-Controller. In the future I plan to implement I and D to get more precise motions but currenty am very content with the Robopack following ability. Below is a video of my tuned P-Controller on the robot.
 
-<video width="320" height="240" controls>
-  <source src="assets/img/portfolio/DailyJournal/" type="video/mp4">
-</video>
+<!-- VIDEO NEEDED: P-Controller tuning test (1/28/2026) -->
 
 
 ## 1/29/2026
@@ -475,3 +471,223 @@ After I fixed this, I also did a revamp of the RP2040 Code by turning the code i
 As I was testing, I ran into a new issue when my teacher Mr. Budzichowski walked in front of the robot and the robot decided that it didn't like him, so it charged full speed at him...
 
 Ya, bit of a safety issue... luckly he was fast on his feet and was able to skilfully dodge the robot, but I do need a solution for this. A few solutions come to mind. The first is a soft bumper on the outside so that instead of a semi-sharp alluminium frame hitting something or someone, a softer pool noodle impacts instead. Secondly, I want to implement a safety mechanism which shuts off the motor power if a super sudden change in desired power is called for. Lastly, maybe a limit switch on the front of the robot so if an object is hit, then it instantly stops no matter what.
+
+Also I ordered my front wheels but they got delayed to next sunday due to weather...
+
+## 2/4/2026
+
+We have been snowed in for the past 2 days of school, so I have been focused on cleaning up documentation and getting my documentation fully updated. I started by re-organizing the portfolio pages to highlight key parts of the Robopack's journey, then I used ChatGPT in VSCode for the first time, which allowed the AI to see and change all files in my repo, which was super usefull. I used this tool to change the size of all my images to 1080 width with auto chosen height, which really cleaned up my website. I also had the AI grab documentation from my daily journal and sort the info into each portfolio page which will make my documenting easier because everything I want to referance is consolodated for me.
+
+I also implemented a safety stop into my RP2040 Seeed code where if the change in any one motor is more than a certain threshold, which I set to 30, then the motors are set instantly to stop until the values are within a safe range again. The code is shown below:
+
+```cpp
+if (abs(LP - lastLP) > maxAllowedPowerChange) {
+    RP = 90;
+    LP = 90;
+}
+if (abs(RP - lastRP) > maxAllowedPowerChange) {
+    RP = 90;
+    LP = 90;
+}
+```
+## 2/6/2026
+
+Today, I focused on getting all the programming testing updated and documented. I had a bunch of videos on my phone from testing and I used today to transfer them to my repo, and shrink the file sizes to be more manageable. As a quick update on progress, I have been told by Mr. Dubick that we have 12 days of class left till the projects are due, but I'm feeling pretty good because all I have left currently is to attach the front castor wheels which come this weekend, test some safety features, make the rasoberry Pi auto boot to my program, buy cut finish and attach the fancy outer wood(poplar wood) to the robopack. Lastly, I want to make a nice reveal video for the Robopack and finish up the portfolio nicely.
+
+For what I got done today, like I said prior I did some documenting, but I also focused on the Raspberry Pi program running on startup, which would allow the robot to run and follow a person simply by turning on the power. 
+
+In order to do this, I tried two methods from this [tutorial](https://www.dexterindustries.com/howto/run-a-program-on-your-raspberry-pi-at-startup/) that I found.
+
+The first methods I tried was to run the program using .bashrc. This seemed like a good option due to it
+
+## 2/10/2026
+Today I woke up early to go to lowes, bought the nice fancy outer wood, and cut it to the sizes I need. I chose to make a blunt joint at the corner of the wood so that meant for my 24x20 robopack frame, I cut 2x 24" pannels, and two 21.5" pannels which account for the extra wood width on the corners. I plan to use a router to make a .75" bevel on the ends giving a smoother asthetic to the robot. I also cut 4 extra small scrap pieces so that I can experiment with different types of finishes and choose my favorite. I plan to do that tommorow along with drilling the mounting holes into the wood, which I designed a 3D printed template in CAD to help me accuratly drill.
+
+## 2/11/2026
+Today I went and cut out indents in my wood to allow the wood to go around the 80-20 brackets. I used the bandsaw and a square to get my cuts accurate. 
+
+I also got my front wheels today and attached them to the robopack. I got lucky with the hole placement and was able to simply print some washers and attach 3 of the four holes into the bottom of the robopack securing the wheels. 
+
+Lastly, I went and bought some wood stains yesterday to try them out and see if they would make the wood look nicer. I decided to try 3 different stains on my tester pieces and choose my favorite. To explain how staining works, you first have to sand with 220 grit sandpaper, then you apply a coat of pre-stain, and after waiting 15-20 mins, you can paint on a stain into the wood. After staining, you should put on an polyuerthane or polyacrylic finish to protect the wood. 
+
+## 2/12/2026
+Today, I didn't have engineering class but during the second half of my free period, I went over and sanded down the cutouts on my wood frame to ensure everything fit where it was supposed to. Next I plan to drill some mounting holes using my 3D printed templates, as well as some wiring holes so that I can eventually move all my electronics to underneath the robopack wood
+
+## 2/17/2026
+Today, school was off but the lab was open so I came in to work on the most time consuming part of my project, staining the wood. Here are the steps and workflow on how I bought, cut, preppared, stained, and finished my wood:
+
+### Determining the wood I wanted:
+
+When I was searching for a nice outer shell wood for my robopack, I had to main factors in mind. I wanted a wood that would look nice and presentable, but I also didn't want to spend an insane amount of money on the wood. After looking through some different woods on Lowes website and talking with Dr. Taylor, one of the engineering teachers who is well versed in woodworking, I decided upon using Poplar Wood. Poplar wood is a lighter hardwood which is easy to work with and has a nice grain pattern. The one downside was that it has a greenish tint but the stain should get rid of that green completely.
+
+At Lowes, I bought 5 boards of 12"x24" .75" thick Poplar and 1 board of 8"x24" .75" thick Poplar. This worked out nicely because my robopacks dimensions are 20"x24"x12"(w,l,h) so I would have less cutting to do. The total price of the wood order was ~$130.
+
+I also proceeded to buy some stains in order to make the wood look darker and nicer. I bought Minwax Pre-Stain and 3 different Minwax stains to try some different colors and choose my favorite. I bought the smallest volumes they had but in the end it turned out to be the perfect amount.
+
+### Cutting the Poplar Wood to size, drilling holes, & adding gaps
+
+Once I had bought all the wood, I planned out where each piece would go and the size of which I would need to cut it too. Before buying I had done some planning to ensure I bought enough wood, but I double checked and layed out the wood before I started cutting it all. Heres the plan:
+
+Left & Right Sides: 24"x12" (3"x3" gap in bottom corners for the 8020 mounting plate) 
+Front & Back Sides: 21.5"x12" ( 1/4" bevel on one side only on 12" edge to give less boxy asthetic)
+Bottom Sides: 24"x12" + 24"x8" to fill the 20" space (3"x1.5" gap in outer side corners for 8020 tubing)
+
+I also had to cut an 1/8 off several of the so called 24" pieces because they were actually 24.125"
+
+To make all the general shape cuts such as cutting the 24"x12" to 21.5" for the front and back, or correcting the 24.125" to be 24", I used the table saw as seen below in the short video:
+
+<!-- VIDEO NEEDED: Table saw cutting wood (2/17/2026) -->
+
+To cut the gaps in the wood, I chose to use the bandsaw instead because the table saw would leave a circular grove in the wood, whereas the bandsaw cuts veritically so I can cut perpindicular angles. The downside was that the clamp on the bandsaw wasn't super straight, but I tried my best and got the cuts relatively straight. Below is all the wood after cutting:
+
+Then, I used some 3D printed drilling templates I made previously to help me drill consistent holes for mounting the boards. I didn't have a metal busing in the templates so I had to be carefull to drill through the template, not drill the template itself.
+
+### Prepping the wood - Sanding
+
+Once all the boards were cut and I ensured that they would fit their intended area, I began my long and difficult sanding journey to get the boards ready for staining. According to the instructions on the Minwax stain, I used  220 grit sandpaper on a orbital sander on every face of each piece, yes, even the edge faces and gap faces. It took like 2 hours in total I think. 
+
+After using the orbital sander, I started sanding the edges & corners of each piece by hand, ensuring everything was nice and smooth, also a massive pain. I think I spent an hour or so and my hand was hurting a bit by the end, but I'm probably fine.
+
+Finally, I used the router table and a 1/4" Bevel bit to make the roundings on the front and back panels. While they turned out a little bit rough, I used the orbital sander with the 220 grit sandpaper and cleaned up the round making it look nice.
+
+### Prepping the wood - Pre-Stain
+
+Once all my pieces were sanded, I brought them outside to do the final steps before staining the wood. I started by using a brush to get any big chunks of dust or woodchips off the boards. Then, I used a damp paper towel and wiped down each board to try and get all the sawdust off the boards leaving the board ready for the Pre-Stain coat.
+
+Once the wood had dried from the damp towel, I applied the Minwax Pre-Stain I bought on the wood using a foam brush, and set a 10 minute timer. Once the timer finishes, it will be time to stain.
+
+### Staining the wood
+
+After the Pre-Stain coat dried for 10 minutes, I applied my Minwax 232 Red Chestnut Stain which I had chosen as the color to stain my wood. I once again used a foam brush(different one than the pre-stain!) to apply a coat of stain on the wood. I tried to not make it too thick but I'm not sure if I did it that well, but I tried lol. After staining, I let the piece dry for a day.
+
+I then came back the next day and stained the back of the board. However I was unable to do a second coat because I ran out of stain and was just barely able to finish my first coat at the expense of getting stained a bit myself.
+
+### Finishing the wood
+
+Due to time constraints, I did not apply a finish to the wood.
+
+### Final Results
+
+<!-- PHOTO NEEDED: Stained wood final results (2/17/2026) -->
+
+## 2/18-26/2026 
+
+### Attaching the wood frame
+
+Once the frame was all done, I went to attach my wood boards to the frame, but I ran into a bit of an issue. My bolts were too short to reach through the wood and into the nut below. To fix this issue, I had to buy a 25 pack of 1.125" bolts from McMasterCar because apparently local hardware stores don't sell this size(I tried...).
+
+Once the screws arrived, I attached the boards to the metal chassis, aligned the top of the boards on the side, and below is how it turned out.
+
+<!-- PHOTO NEEDED: Wood panels attached to frame (2/18-26/2026) -->
+
+### Re-Attaching Wiring to wooden frame
+
+I decided to swap my wiring from the acrylic piece I cut that was a bit too small to fit everything onto the wood. To do so, I used a lot of velcro so everything could be adjustable and nothing truly permanent or needing holes in the wood. I attached most of the electronics on the underside of the robot, but I placed the main breaker and battery on the top so they would be easy to access to turn off the robot and to swap battery's. I also ended up putting my raspberry pi and camera at the top becasue they are packaged together and by attaching with velcro on the inner front wall, the camera has a good view of the user. Below is my final wiring:
+
+#### Bottom Wiring:
+
+<!-- PHOTO NEEDED: Bottom wiring layout -->
+
+#### Front Side Wiring:
+
+<!-- PHOTO NEEDED: Front side wiring layout -->
+
+
+
+### Tuning the motion of the robopack
+
+Once the robopack had all the proper electronics attached and the final frame on, I went back into my code to refine the tuning. Originally I tried to tune multiple variables at once, such as tuning Kp and Kd at the same time but I was not getting great results from this and decided to take a step back to think about my approach.
+
+After taking some time to think, I decided to start simple and only use the P of the PID controller to have just direct error based correction. I started with a distance Kp of 0.04 which I had used in previous PID testing trials and a angular Kp of 0.75 which I also once used in previous tests. The first test run was immensely better than any of the other trials I had run before and I knew I was on the right track.
+
+#### Trial #1 - Distance(Kp=0.04, Ki=0.00, Kd=0.00) & Angular Kp(Kp=0.75, Ki=0.00, Kd=0.00)
+Distance Results: 
+- Smooth forward motion and reactions, bit jerky when it comes to stopping but pretty good
+
+Angle Results: 
+- Decent turning but overshooting and not correcting small/mid error, not as reactive to big turns
+
+#### Trial #2 - Distance(Kp=0.04, Ki=0.00, Kd=0.00) & Angular Kp(Kp=1, Ki=0.00, Kd=0.00)
+Distance Results: 
+- No changes applied from trial #1
+
+Angle Results: 
+- Now corrects small/mid errors, but is overshooting back and forth.
+
+#### Trial #3 - Distance(Kp=0.06, Ki=0.00, Kd=0.02) & Angular Kp(Kp=1, Ki=0.00, Kd=0.1) 
+Distance Results: 
+- Much worse so I put it back to normal
+
+Angle Results: 
+- Looking amazing, accurate yet smooth with the Kd dampening helping when on target to not oscilate.
+
+#### Trial #4 - Distance(Kp=0.04, Ki=0.00, Kd=0.00) & Angular Kp(Kp=1, Ki=0.00, Kd=0.1) 
+Distance Results: 
+- Back to being good, but I noticed that it has trouble holding a consistent following speed when I am walking. I am going to try a PIDF to account for friction so that the movement is smoother
+
+Angle Results: 
+- No changes applied from trial #3
+
+### Implementing a PIDF controller for Distance
+
+To try and hold a more constant following speed, I tried implementing a PIDF controller(tecnically a PDF controller bc I don't use Integral). The F coefficient called Feedforward is used to apply a constant force to the controllers output, helping the mechanism overcome friction and have more stable movements.
+
+Originally I made the F coefficient myself by simply applying an extra forwards power when the ouput was forwards, and vise versa for backwards. This works really good when it came to the distance and keeping a consistent speed, but when standstill, the power would still apply causing the turning to get messed up and be overly reactive. To fix this, I turned to my best of friends, ChatGPT and asked it about some different solutions I could use. I chose to implement a more complex system which only boosts the power on small inputs for the drive, but any large movements do not have the boost applied. I also tried implementing this on the turning PID but it made it a lot worse, so I only implemented F on the drive portion. Below is the F code concept ChatGPT gave me:
+
+```cpp
+float minMovePower = 7;
+
+if (abs(speedCorrection) > 0) {
+  speedCorrection = 
+    constrain(speedCorrection,
+              -speedLim,
+              speedLim);
+
+  if (abs(speedCorrection) < minMovePower) {
+    speedCorrection = minMovePower * (speedCorrection > 0 ? 1 : -1);
+  }
+}
+```
+
+## 2/27/2026
+
+The Robopack is working!!! After implementing the PIDF controller for distance, I was happy with the control my robot had and declared the V1 Robopack project a success! I also learned that the Robopack is strong enough to carry me inside it so I had some fun with friends where my Robopack chased them while I sat inside for the ride. Charlotte Latin Fab Lab instagram account posted a video of me in the Robopack and it got 1.4k views or something, which is cool and fun to have my project public.
+
+## 2/28/2026 - 3/3/2026
+
+I have been working on a 1 slide presentation of the RoboPack, I have been using solidworks visualizer to make renderings of differing parts of the project and Canva for the slide itself and the outline.
+
+## 3/4/2026
+
+Today, I worked some more on my 1 slide presentation, I was able to make the solidworks rendering have no background and then orriented the slides background as the rendering, which allowed the shadows and lighting to blend naturally into the slide, instead of having a slight box around the image do to slight change in color bc of the inconsistent color caused by lighting.
+
+## 3/5/2026
+
+The RoboPack slideshow was submited today, and the V1 of the project is officially turned in. During class, a random person was drawn to present their slide and project to the class. Also my Andymark wheels to replace my molded wheels that keep slipping came in today, so I started assembling them, and got the tires and tube on the inner rim. I still need to install the side hub caps and inflate the tube.
+
+## 3/6/2026
+
+Today, we continued watching presentations and I got to present today, which went well. I had the RoboPack folow me on stage, and then presented my slideshow and awnsered questions from Mr. Dubick and my classmates. I also used my free period today to install the side hub caps, and got the tires ready to be inflated.
+
+## 3/23/2026
+
+We back from spring break yall!! It was super fun but do you know what is even more fun! Tuning the Robopack PID's for an hour!!! Today, I observed the robopacks motion and attempted to make the movements more fluid and accurate. The main change I made today was I implemented a high speed Angular PID to make the robopacks turning less sensitive at higher speeds, and then I had gemini help me with integrating this PID gradually and scale it smoothly as the robopacks speed increased. This worked very well, but it also opened my eyes to the fact that my normal Angular PID might have too high of a D value or the deadzone might be too big causing it to stall before correcting large errors.
+
+## 3/24-30/2026
+
+I have been optimizing my PID's during this time and have focused on adding a safety feature to the code. Now, when the camera looses it's target for more than .2 seconds, the Robopack full stops and waits for the target to be regained until it can move again. While I got the safety feature working fairly easily, It took a long time and many modifications to the code to make sure the safety didn't negatively effect the previous tracking and kept the following smooth, but I was able to do so by adjusting the incoming data rate and 
+
+## 3/31/2026
+
+Today, I continued trying PID tuning and learned about a PID Controller style called a Gain-Scheduled PID, which is simular to what I did with my low speed and high speed PID with interpolation inbetween to smoothly scale the controller between two PID setpoints. I had AI modify the code just a bit to make the Gain-Scheduled PID more defined and easier to read and interperet.
+
+## 4/1/2026
+
+Guess what I did today!? I continued PID testing!! today I focused on getting the highspeed PID to dampen the heading changes at high speeds but was unable to get a satisfactory result. At a low P value, the robopack drove straight and seemed perfect, but would start to veer off to the side and didn't correct itself. At a high P value, it would way overshoot and literally overshoot so far that the safety kicks in to stop all movement. At a mid level P value, I simply got meh. It would correct but there was still overcorrection. I also tried playing around with the D value but my issue comes down to this. The D is PID only dampens large error corrections, yet for my robopack, I need to dampen the small corrections, while also allowing large error corrections.
+
+## 4/8/2026
+
+Today, I decided to go through the code and simplify as much as possible. When doing so, I desided to remove the I in PID because it was never used and simply cluttered up the code. I also went through and removed all constraints on the motor power, and used scaling rather than limiting to ensure the a robot speed limit, which fixed a lot of my turning at high speed issues. Lastly, I played with the raspberry Pi code to send data more often so that the safety would not trigger and stop the robot mid movement while the target was simply not updated for a second.
+
+## 4/14/2026
+Today, I finished my showcase presentation slideshow and wrote a script for it. The presentation needed to be under 2 minutes and I wrote like 6 minutes worth of script, so I through it to gemini and it consolidated in nicely into 2 minutes while fixing up some phrasing and condensing the info nicely.
