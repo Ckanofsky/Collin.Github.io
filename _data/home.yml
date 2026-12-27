@@ -1,0 +1,204 @@
+# Content for the home page (index.md).
+# Edit the text here; the layout lives in _layouts/home.html and _includes/home_*.html.
+
+header:
+  title: "Collin Kanofsky"
+  text: "Engineering Portfolio"
+  button: "View Projects"
+  buttonlink: "#projects"
+
+# ---------------------------------------------------------------------------
+# Projects
+#
+# Each project shows as a card; clicking it opens a pop-up with the details.
+#   image:  path to a photo. Leave it out to show a "photo coming soon" placeholder.
+#   icon:   Font Awesome icon used on the placeholder.
+#   link:   where "View full project" goes. Leave it out to hide the button.
+#   external: true opens the link in a new tab.
+# ---------------------------------------------------------------------------
+projects:
+  section: projects
+  title: "Projects"
+  text: "Things I've designed, built and programmed."
+  closebutton: "Close"
+  list:
+    - id: robopack
+      title: "The Robopack"
+      meta: "Senior Capstone · 2025–2026"
+      subtitle: "An autonomous robot that carries your backpack"
+      summary: "A person-following robot that tracks its owner with an AI camera and carries their backpack for them."
+      image: assets/img/Cover.png
+      alt: "The finished Robopack: an 80/20 aluminum frame with wooden side panels and pneumatic wheels"
+      icon: fas fa-robot
+      description: >-
+        The Robopack was my senior engineering capstone at Charlotte Latin School: a robot that
+        follows you and carries your backpack so you don't have to. A Raspberry Pi 5 with a
+        Raspberry Pi AI Camera finds and tracks a person, then sends their position to a custom
+        motor-control board that drives two CIM motors to keep the robot following behind them.
+        I designed, built, wired and programmed the whole robot.
+      highlights:
+        - "Designed the robot in SolidWorks and built it on an 80/20 aluminum frame with custom gearboxes"
+        - "Tracked people in real time with a Raspberry Pi 5 and the Raspberry Pi AI Camera"
+        - "Designed and milled a double-sided motor-control PCB around a Seeed XIAO RP2040"
+        - "Molded custom rubber drive wheels"
+        - "Tuned PIDF drive control and PID turning for smooth, steady following"
+        - "Documented the full build with a project plan, Gantt charts, a BOM and a daily journal"
+      skills: ["SolidWorks", "Raspberry Pi", "Python", "Computer vision", "PID control", "PCB design", "Molding & casting"]
+      link: robopack.html
+      link_text: "Explore the full build"
+      external: false
+
+    - id: frisbee
+      title: "Frisbee Launcher"
+      meta: "Fab Academy · 2024"
+      subtitle: "A machine that launches frisbees for solo practice"
+      summary: "A launcher that feeds frisbees one at a time into a spinning wheel, so you can practice catching on your own."
+      # image: assets/img/projects/frisbee.jpg
+      alt: "Frisbee launcher"
+      icon: fas fa-compact-disc
+      description: >-
+        My Fab Academy 2024 final project: a frisbee launcher that lets our school's players, or
+        anyone else, practice even when they're alone. Frisbees stack in a column, a solenoid
+        pushes one at a time into a spinning wheel, and the wheel launches it. You set the
+        distance and delay on an OLED menu with a rotary encoder, then press a button to fire.
+      highlights:
+        - "Modeled the launcher in Onshape with parametric finger joints"
+        - "CNC-milled the plywood base and laser-cut the frame joints"
+        - "Designed and milled a custom KiCad PCB around a Seeed XIAO microcontroller"
+        - "Iterated on the launch wheel through 3D printing and silicone and urethane casting after early wheels tore apart at speed"
+        - "Programmed the OLED menu, rotary encoder, solenoid feeder and brushless motor in Arduino C++"
+      skills: ["Onshape", "CNC milling", "Laser cutting", "3D printing", "Molding & casting", "KiCad", "Arduino C++"]
+      link: "https://fabacademy.org/2024/labs/charlotte/students/collin-kanofsky/Final%20Project/"
+      link_text: "View on Fab Academy"
+      external: true
+
+    - id: robotics
+      title: "Competitive Robotics"
+      meta: "FTC & FRC · 7 years"
+      subtitle: "Designing, building and programming competition robots"
+      summary: "Seven years of FIRST robotics, including leading two competition teams."
+      # image: assets/img/projects/robotics.jpg
+      alt: "Competition robot"
+      icon: fas fa-cogs
+      description: >-
+        Robotics is where my love for engineering started. Over seven years on FIRST Tech
+        Challenge and FIRST Robotics Competition teams, I learned CAD, fabrication, programming
+        and leadership, and went on to lead two competition teams. More about the teams and
+        robots is coming soon.
+      # highlights:
+      #   - ""
+      skills: ["Java", "CAD", "Team leadership"]
+      # link: ""
+      # link_text: ""
+      # external: true
+
+    - id: console
+      title: "FPGA Game Console"
+      meta: "Personal Project · 2026"
+      subtitle: "A homemade 3D game console on an FPGA"
+      summary: "A 3D game console built from scratch on an FPGA, with my own GPU, wireless controllers and programming language."
+      # image: assets/img/projects/console.jpg
+      alt: "FPGA game console"
+      icon: fas fa-gamepad
+      description: >-
+        A 32-bit 3D game console I'm building on a Sipeed Tang Mega 138K FPGA board. The GPU,
+        display output and memory system are my own Verilog, running alongside the chip's
+        built-in RISC-V CPU, and the console draws to a TV over HDMI at 1280×720 and 60 Hz.
+        Games are written in Rivet, a programming language I created for it, and played on
+        wireless ESP32 controllers with their own screens. It's still a work in progress.
+      highlights:
+        - "Designed a tile-based 3D GPU in Verilog with depth buffering, lighting, mipmapped textures, fog, transparency and 2× anti-aliasing"
+        - "Measured 92,160 triangles per frame at 60 fps on the board"
+        - "Wrote HDMI output from scratch, including the TMDS encoder and video timing"
+        - "Created Rivet, a programming language for the console, with a C++ compiler that outputs RISC-V assembly"
+        - "Built wireless ESP32 controllers with a custom radio protocol"
+        - "Built a pipeline that turns Blender models into the GPU's triangle format"
+      skills: ["Verilog", "FPGA", "RISC-V", "C++", "ESP32", "Computer graphics"]
+      link: "https://github.com/SynoCantCode/fpga-game-console"
+      link_text: "View on GitHub"
+      external: true
+
+# ---------------------------------------------------------------------------
+# About
+# ---------------------------------------------------------------------------
+about:
+  section: about
+  title: "About Me"
+  text: "Engineer, builder and lifelong robot fan"
+  body: >-
+    I'm Collin Kanofsky, and I love building things that move, sense and think. I got my start
+    in FIRST robotics, where seven years on FTC and FRC teams, including leading two of them,
+    taught me CAD, fabrication, programming and how to keep a big team project on track.
+
+
+    Since then I've taken on bigger projects of my own: a frisbee launcher for Fab Academy in
+    2024, the Robopack for my senior engineering capstone at Charlotte Latin School, and now a
+    3D game console built from scratch on an FPGA. I like working across the whole project, from
+    mechanical design and fabrication to circuit boards, firmware and software.
+
+# ---------------------------------------------------------------------------
+# Skills
+# ---------------------------------------------------------------------------
+skills:
+  section: skills
+  title: "Skills"
+  text: "Tools and techniques I use across my projects."
+  groups:
+    - title: "CAD & Design"
+      icon: fas fa-drafting-compass
+      items:
+        - "SolidWorks (CSWP certified)"
+        - "Onshape"
+        - "SolidWorks Visualize renderings"
+        - "Blender"
+    - title: "Fabrication"
+      icon: fas fa-tools
+      items:
+        - "3D printing"
+        - "CNC milling"
+        - "Laser cutting"
+        - "Molding & casting"
+        - "80/20 aluminum framing"
+    - title: "Electronics"
+      icon: fas fa-microchip
+      items:
+        - "PCB design (KiCad)"
+        - "PCB milling (MakeraCAM)"
+        - "Microcontrollers (RP2040, ESP32)"
+        - "Raspberry Pi"
+        - "FPGAs"
+        - "Motor control & soldering"
+    - title: "Programming"
+      icon: fas fa-code
+      items:
+        - "Python"
+        - "C++ & Arduino"
+        - "Java"
+        - "Verilog"
+        - "RISC-V assembly"
+        - "PID control & computer vision"
+    - title: "Leadership & Planning"
+      icon: fas fa-users
+      items:
+        - "Leading robotics teams"
+        - "Gantt charts & task tracking"
+        - "Bills of materials"
+        - "Technical documentation"
+
+# ---------------------------------------------------------------------------
+# Contact
+# ---------------------------------------------------------------------------
+contact:
+  section: contact
+  title: "Contact"
+  text: "Want to talk engineering? Get in touch."
+  links:
+    - title: "Email"
+      icon: fas fa-envelope
+      url: "mailto:Collin.kanofsky@gmail.com"
+    - title: "GitHub"
+      icon: fab fa-github
+      url: "https://github.com/Ckanofsky"
+    # - title: "LinkedIn"
+    #   icon: fab fa-linkedin
+    #   url: ""

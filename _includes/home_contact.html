@@ -1,0 +1,27 @@
+{%- comment -%}
+  Home page contact links. Content comes from _data/home.yml (contact).
+{%- endcomment -%}
+{%- assign contact = site.data.home.contact -%}
+<!-- Contact -->
+<section class="page-section" id="{{ contact.section | default: "contact" }}">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12 text-center">
+        <h2 class="section-heading text-uppercase">{{ contact.title | default: "Contact" }}</h2>
+        {%- if contact.text %}
+        <h3 class="section-subheading text-muted">{{ contact.text }}</h3>
+        {%- endif %}
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-lg-12 contact-links">
+        {%- for link in contact.links %}
+        <a class="btn btn-primary btn-xl text-uppercase" href="{{ link.url }}"{% unless link.url contains "mailto:" %} target="_blank" rel="noopener"{% endunless %}>
+          <i class="{{ link.icon }}"></i> {{ link.title }}
+        </a>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End Contact -->
