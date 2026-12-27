@@ -1,4 +1,4 @@
-# [Collin Kanofsky — Engineering Portfolio](https://ckanofskyschool.github.io/Collin.Github.io/)
+# [Collin Kanofsky — Engineering Portfolio](https://ckanofsky.github.io/Collin.Github.io/)
 
 A Jekyll site hosted on GitHub Pages.
 

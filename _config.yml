@@ -14,7 +14,7 @@
 #theme: jekyll-agency
 remote_theme: raviriley/agency-jekyll-theme
 
-url    : "https://ckanofskyschool.github.io" # the base hostname & protocol for your site
+url    : "https://ckanofsky.github.io" # the base hostname & protocol for your site
 baseurl: "/Collin.Github.io" # the subpath of your site
 
 title      : Collin Kanofsky
